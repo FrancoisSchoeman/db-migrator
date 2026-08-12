@@ -1,0 +1,24 @@
+{
+  "migrations": [
+    {
+      "name": "project_name",
+      "type": "mysql",
+      "active": true,
+      "dropDatabase": true,
+      "source": {
+        "host": "host.name",
+        "port": "3306",
+        "user": "root",
+        "password": "CHANGE_ME",
+        "database": "db_name"
+      },
+      "destination": {
+        "host": "localhost",
+        "port": "3306",
+        "user": "root",
+        "password": "CHANGE_ME",
+        "database": "db_name"
+      }
+    }
+  ]
+}

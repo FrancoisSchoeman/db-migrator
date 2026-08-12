@@ -1,0 +1,4 @@
+config.json
+dumps/
+*.sql
+bin
