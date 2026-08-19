@@ -16,6 +16,23 @@ This project was 100% hand-written.
 - For Postgres migrations: `pg_dump`, `psql` on `PATH`
 - `config.json` (copy from `config.example.json`)
 
+### Install client tools (Debian / Ubuntu / WSL)
+
+```bash
+sudo apt update
+sudo apt install -y mysql-client postgresql-client
+```
+
+Verify:
+
+```bash
+go version
+mysql --version
+mysqldump --version
+psql --version
+pg_dump --version
+```
+
 ## Quick Start
 
 Copy the example config file and edit it to your needs:
